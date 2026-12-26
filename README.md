@@ -231,7 +231,9 @@ No simulated performance metrics are presented as actual experimental findings.
 
 ## 🚀 Live Demo
 
-[Streamlit Community Cloud URL — to be added after deployment]
+Access the deployed application:
+
+https://technlp-robustness-lab.streamlit.app
 
 ## 📌 Project Status
 
