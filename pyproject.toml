@@ -1,0 +1,15 @@
+[project]
+name = "final-exam"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "FulviusMT", email = "novalkurniawan1128@gmail.com"},
+]
+dependencies = ["streamlit>=1.65.0", "tensorflow>=2.20.0", "scikit-learn>=1.7.2", "joblib>=1.6.0", "pandas>=2.3.3", "numpy>=2.2.6", "plotly>=7.3.0", "lime>=0.2.0.1", "transformers>=5.20.2", "torch>=2.14.1", "datasets>=5.2.0", "accelerate>=1.15.0"]
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+
+
+[tool.pdm]
+distribution = false
