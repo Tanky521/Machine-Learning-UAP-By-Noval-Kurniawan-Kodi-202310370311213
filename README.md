@@ -1,8 +1,8 @@
-# 🧠 TechNLP Robustness Lab
+# TechNLP Robustness Lab
 
 ### Analisis Ketahanan Model NLP (LSTM, GRU, BERT, dan Transformer) terhadap Kesalahan Tata Bahasa pada Teks Domain Teknologi
 
-## 📌 Project Description
+## Project Description
 
 **TechNLP Robustness Lab** merupakan aplikasi berbasis web yang dikembangkan menggunakan Streamlit untuk mendukung eksplorasi dataset dan analisis ketahanan model Natural Language Processing (NLP) terhadap kesalahan tata bahasa pada teks domain teknologi.
 
@@ -15,7 +15,7 @@ Penelitian ini berfokus pada empat arsitektur NLP, yaitu:
 
 Aplikasi ini menyediakan fasilitas eksplorasi dataset, analisis karakteristik teks, perbandingan kalimat, serta visualisasi hasil evaluasi model.
 
-## 🎯 Research Objectives
+## Research Objectives
 
 1. Mengeksplorasi dataset kalimat dalam domain teknologi.
 2. Menganalisis karakteristik dan variasi kalimat.
@@ -23,7 +23,7 @@ Aplikasi ini menyediakan fasilitas eksplorasi dataset, analisis karakteristik te
 4. Menganalisis perubahan performa model terhadap gangguan tata bahasa.
 5. Menyajikan hasil analisis melalui visualisasi berbasis web.
 
-## 📚 Dataset Information
+## Dataset Information
 
 Dataset yang digunakan dalam proyek ini berasal dari Hugging Face:
 
@@ -59,7 +59,7 @@ Dataset memiliki lima kolom utama:
 
 Dataset belum menyediakan label eksplisit untuk klasifikasi kalimat benar dan salah maupun pasangan kalimat bersih dan kalimat yang mengalami kesalahan. Oleh karena itu, data evaluasi dan label referensi perlu dipersiapkan secara terpisah untuk pengukuran robustness model.
 
-## ✨ Application Features
+## Application Features
 
 ### 1. Dashboard
 Menampilkan informasi umum proyek, ringkasan dataset, dan navigasi aplikasi.
@@ -109,7 +109,7 @@ Model yang menjadi fokus penelitian:
 ### 6. About
 Menampilkan latar belakang penelitian, tujuan, informasi dataset, arsitektur model, metodologi, dan teknologi yang digunakan.
 
-## 🤖 Model Evaluation Metrics
+## Model Evaluation Metrics
 
 Aplikasi menyediakan struktur evaluasi untuk metrik berikut:
 
@@ -132,7 +132,7 @@ R = \frac{Accuracy_{perturbed}}{Accuracy_{clean}} \times 100\%
 
 Nilai evaluasi akan ditampilkan berdasarkan hasil eksperimen yang sebenarnya. Model terlatih dan hasil evaluasi aktual belum disertakan dalam versi aplikasi ini.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 Teknologi yang digunakan:
 
@@ -146,7 +146,7 @@ Teknologi yang digunakan:
 - Git
 - GitHub
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 TechNLP-Robustness-Lab/
@@ -173,7 +173,7 @@ TechNLP-Robustness-Lab/
 └── .gitignore
 ```
 
-## ⚙️ Installation Steps
+## Installation Steps
 
 ### 1. Clone Repository
 
@@ -219,7 +219,7 @@ The application will be available at:
 http://localhost:8501
 ```
 
-## 📊 Results and Analysis
+## Results and Analysis
 
 The application provides interactive data exploration and visualization to support the analysis of grammatical robustness in technology-domain text.
 
@@ -229,13 +229,13 @@ Actual model evaluation results, comparison tables, and performance graphs will 
 
 No simulated performance metrics are presented as actual experimental findings.
 
-## 🚀 Live Demo
+## Live Demo
 
 Access the deployed application:
 
 https://technlp-robustness-lab.streamlit.app
 
-## 📌 Project Status
+## Project Status
 
 Current development includes:
 
@@ -248,7 +248,7 @@ Current development includes:
 
 Integration of trained NLP models and actual experimental evaluation results remains a separate development step.
 
-## 📄 License
+## License
 
 This project is developed for academic and educational purposes. Please refer to the original dataset repository for its applicable license and usage conditions.
 
